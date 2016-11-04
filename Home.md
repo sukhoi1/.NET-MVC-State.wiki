@@ -4,4 +4,4 @@
 ### Note:  System.Web.HttpApplicationState implements NameObjectCollectionBase  contains ArrayList _entriesArray; Get: return (NameObjectEntry)_entriesArray[index].Value;
 http://www.dotnetframework.org/default.aspx/4@0/4@0/DEVDIV_TFS/Dev10/Releases/RTMRel/ndp/fx/src/CompMod/System/Collections/Specialized/NameObjectCollectionBase@cs/1305376/NameObjectCollectionBase@cs
 
-### For every single property write the whole list is locked.
+### Note: For every single property write the whole list is locked.
