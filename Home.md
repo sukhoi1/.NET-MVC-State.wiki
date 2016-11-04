@@ -1,6 +1,6 @@
 * Web.confg (previous topic)
 * Application State
-* Session State
+* Session State (session data and session state)
 * Cache data
 * Chache markup
 * Static variables
