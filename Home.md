@@ -1,5 +1,11 @@
+* Web.confg (previous topic)
 * Application State
 * Session State
+* Cache data
+* Chache markup
+* Static variables
+* ViewBag
+* Stateful ASP.NET
 
 ### Note:  System.Web.HttpApplicationState implements NameObjectCollectionBase  contains ArrayList _entriesArray; Get: return (NameObjectEntry)_entriesArray[index].Value;
 http://www.dotnetframework.org/default.aspx/4@0/4@0/DEVDIV_TFS/Dev10/Releases/RTMRel/ndp/fx/src/CompMod/System/Collections/Specialized/NameObjectCollectionBase@cs/1305376/NameObjectCollectionBase@cs
