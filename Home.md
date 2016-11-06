@@ -13,3 +13,10 @@ http://www.dotnetframework.org/default.aspx/4@0/4@0/DEVDIV_TFS/Dev10/Releases/RT
 ### Note: For every single property write the whole list is locked => read/write queue is formed.
 
 _Tests for Lock/Unlock (two ways: two threads, async call of two actions)._
+
+	<system.web>
+		<!-- Disable cookies for session -->
+		<!--<sessionState cookieless="UseUri" />-->
+		<!-- Using State Server: regedit HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services port 42424 -->
+		<sessionState cookieless="UseCookies" mode="StateServer" stateConnectionString="tcpip=localhost:42424" />
+	</system.web>
