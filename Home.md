@@ -2,7 +2,7 @@
 * Application State
 * Session State (session data and session state)
 * Cache data
-* Chache markup
+* Cache markup
 * Static variables
 * ViewBag
 * Stateful ASP.NET
