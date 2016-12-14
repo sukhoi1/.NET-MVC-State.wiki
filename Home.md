@@ -1,3 +1,5 @@
+> Go to: https://github.com/sukhoi1/.NET-MVC/wiki/3.-State-Data
+
 * Web.confg (previous topic)
 * Application State
 * Session State (session data and session state)
