@@ -6,7 +6,7 @@
 * Cache data
 * Cache markup
 * Static variables
-* ViewBag
+* ViewBag, ViewData, TempData, HttpContext.Items
 * Stateful ASP.NET
 
 ### Note:  System.Web.HttpApplicationState implements NameObjectCollectionBase  contains ArrayList _entriesArray; Get: return (NameObjectEntry)_entriesArray[index].Value;
